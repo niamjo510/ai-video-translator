@@ -1,0 +1,11 @@
+# Ignorar carpetas de entorno virtual (si tienes)
+__pycache__/
+.venv/
+venv/
+
+# Ignorar archivos multimedia y temporales
+input/
+output/
+temp_audio.wav
+*.mp4
+*.srt
