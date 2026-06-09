@@ -2,6 +2,7 @@
 __pycache__/
 .venv/
 venv/
+spec.md
 
 # Ignorar archivos multimedia y temporales
 input/
@@ -9,3 +10,6 @@ output/
 temp_audio.wav
 *.mp4
 *.srt
+
+# Ignorar la caché del modelo
+whisper_cache/
